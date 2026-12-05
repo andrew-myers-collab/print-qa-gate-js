@@ -1,5 +1,7 @@
 # print-qa-gate-js
 
+[![ci](https://github.com/andrew-myers-collab/print-qa-gate-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/print-qa-gate-js/actions/workflows/ci.yml)
+
 Volunteers who print assistive devices get STL files of mixed quality. A bad file wastes filament or
 gives a weak part, and the person who prints it is often not the person who designed it.
 `printgate` checks one STL file (or a folder of them) against a device profile: mesh health, size,
