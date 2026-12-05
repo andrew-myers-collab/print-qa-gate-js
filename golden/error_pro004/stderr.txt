@@ -1,0 +1,1 @@
+error: [PRO004] x: warn_wall 1.5 < min_wall 2

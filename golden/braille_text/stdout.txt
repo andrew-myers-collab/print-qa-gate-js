@@ -1,0 +1,27 @@
+samples/ascii_cube.stl: FAIL
+  [SIZE001 error] The part is too large for this device type.
+  What it means: One side is longer than the profile allows. The device may be too bulky to use.
+  What to do: Make sure you picked the right profile. Ask the designer for a smaller version.
+  Data: part 20.00 x 20.00 x 20.00 mm, profile max 200.00 x 60.00 x 8.00 mm
+
+samples/fin.stl: FAIL
+  [MESH003 error] Some surfaces meet in a bad way.
+  What it means: Three or more surfaces share one edge. The inside and outside of the part are not clear.
+  What to do: Ask the designer for a fixed file. You can also fix it in a free model repair tool.
+  Data: 1 edge(s) shared by 3 or more faces
+  [MESH004 error] Some surfaces face the wrong way.
+  What it means: Some surfaces point in while the surfaces next to them point out. The print can have gaps.
+  What to do: Fix the file in a model repair tool so that all surfaces face outward.
+  Data: 1 edge(s) walked the same way by two faces
+  [SIZE001 error] The part is too large for this device type.
+  What it means: One side is longer than the profile allows. The device may be too bulky to use.
+  What to do: Make sure you picked the right profile. Ask the designer for a smaller version.
+  Data: part 30.00 x 20.00 x 20.00 mm, profile max 200.00 x 60.00 x 8.00 mm
+
+samples/two_parts.stl: FAIL
+  [SIZE001 error] The part is too large for this device type.
+  What it means: One side is longer than the profile allows. The device may be too bulky to use.
+  What to do: Make sure you picked the right profile. Ask the designer for a smaller version.
+  Data: part 60.00 x 50.00 x 20.00 mm, profile max 200.00 x 60.00 x 8.00 mm
+
+3 file(s): 0 PASS, 0 PASS WITH NOTES, 3 FAIL

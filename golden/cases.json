@@ -1,0 +1,367 @@
+[
+ {
+  "name": "clean_json",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "--profile",
+   "utensil-grip",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "clean_json/stdout.json"
+ },
+ {
+  "name": "clean_text",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "--profile",
+   "utensil-grip"
+  ],
+  "exit": 0,
+  "stdout": "clean_text/stdout.txt"
+ },
+ {
+  "name": "defects_json",
+  "args": [
+   "check",
+   "samples/ascii_cube.stl",
+   "samples/fin.stl",
+   "samples/grip_flipped.stl",
+   "samples/grip_huge.stl",
+   "samples/grip_inches.stl",
+   "samples/grip_notes.stl",
+   "samples/grip_ok.stl",
+   "samples/grip_open.stl",
+   "samples/grip_thin.stl",
+   "samples/two_parts.stl",
+   "--profile",
+   "utensil-grip",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "defects_json/stdout.json"
+ },
+ {
+  "name": "defects_text",
+  "args": [
+   "check",
+   "samples/ascii_cube.stl",
+   "samples/fin.stl",
+   "samples/grip_flipped.stl",
+   "samples/grip_huge.stl",
+   "samples/grip_inches.stl",
+   "samples/grip_notes.stl",
+   "samples/grip_ok.stl",
+   "samples/grip_open.stl",
+   "samples/grip_thin.stl",
+   "samples/two_parts.stl",
+   "--profile",
+   "utensil-grip"
+  ],
+  "exit": 1,
+  "stdout": "defects_text/stdout.txt"
+ },
+ {
+  "name": "notes_text",
+  "args": [
+   "check",
+   "samples/grip_notes.stl",
+   "samples/two_parts.stl",
+   "--profile",
+   "utensil-grip"
+  ],
+  "exit": 0,
+  "stdout": "notes_text/stdout.txt"
+ },
+ {
+  "name": "general_json",
+  "args": [
+   "check",
+   "samples/ascii_cube.stl",
+   "samples/fin.stl",
+   "samples/grip_flipped.stl",
+   "samples/grip_huge.stl",
+   "samples/grip_inches.stl",
+   "samples/grip_notes.stl",
+   "samples/grip_ok.stl",
+   "samples/grip_open.stl",
+   "samples/grip_thin.stl",
+   "samples/two_parts.stl",
+   "--profile",
+   "general",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "general_json/stdout.json"
+ },
+ {
+  "name": "keyturner_text",
+  "args": [
+   "check",
+   "samples/ascii_cube.stl",
+   "samples/fin.stl",
+   "samples/grip_flipped.stl",
+   "samples/grip_huge.stl",
+   "samples/grip_inches.stl",
+   "samples/grip_notes.stl",
+   "samples/grip_ok.stl",
+   "samples/grip_open.stl",
+   "samples/grip_thin.stl",
+   "samples/two_parts.stl",
+   "--profile",
+   "key-turner"
+  ],
+  "exit": 1,
+  "stdout": "keyturner_text/stdout.txt"
+ },
+ {
+  "name": "braille_text",
+  "args": [
+   "check",
+   "samples/ascii_cube.stl",
+   "samples/fin.stl",
+   "samples/two_parts.stl",
+   "--profile",
+   "braille-label"
+  ],
+  "exit": 1,
+  "stdout": "braille_text/stdout.txt"
+ },
+ {
+  "name": "clamp_json",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "samples/grip_thin.stl",
+   "samples/grip_notes.stl",
+   "--profile",
+   "wheelchair-clamp",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "clamp_json/stdout.json"
+ },
+ {
+  "name": "edge_unreadable_json",
+  "args": [
+   "check",
+   "golden/inputs/empty.stl",
+   "golden/inputs/truncated.stl",
+   "golden/inputs/bad_vertex.stl",
+   "golden/inputs/bad_number.stl",
+   "golden/inputs/odd_vertices.stl",
+   "--profile",
+   "general",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "edge_unreadable_json/stdout.json"
+ },
+ {
+  "name": "edge_unreadable_text",
+  "args": [
+   "check",
+   "golden/inputs/empty.stl",
+   "golden/inputs/truncated.stl",
+   "golden/inputs/bad_vertex.stl",
+   "golden/inputs/bad_number.stl",
+   "golden/inputs/odd_vertices.stl",
+   "--profile",
+   "general"
+  ],
+  "exit": 1,
+  "stdout": "edge_unreadable_text/stdout.txt"
+ },
+ {
+  "name": "edge_degenerate_json",
+  "args": [
+   "check",
+   "golden/inputs/degenerate_cube.stl",
+   "golden/inputs/collinear_cube.stl",
+   "--profile",
+   "general",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "edge_degenerate_json/stdout.json"
+ },
+ {
+  "name": "edge_small_bed_text",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "--profile",
+   "utensil-grip",
+   "--bed",
+   "90x40x40"
+  ],
+  "exit": 1,
+  "stdout": "edge_small_bed_text/stdout.txt"
+ },
+ {
+  "name": "edge_bed_upper_x",
+  "args": [
+   "check",
+   "samples/grip_huge.stl",
+   "--profile",
+   "utensil-grip",
+   "--bed",
+   "500X100X100"
+  ],
+  "exit": 1,
+  "stdout": "edge_bed_upper_x/stdout.txt"
+ },
+ {
+  "name": "profiles_builtin",
+  "args": [
+   "profiles"
+  ],
+  "exit": 0,
+  "stdout": "profiles_builtin/stdout.txt"
+ },
+ {
+  "name": "profiles_custom",
+  "args": [
+   "profiles",
+   "--profiles",
+   "golden/inputs/profiles_custom.json"
+  ],
+  "exit": 0,
+  "stdout": "profiles_custom/stdout.txt"
+ },
+ {
+  "name": "custom_profile_json",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "samples/ascii_cube.stl",
+   "--profile",
+   "cup-handle",
+   "--profiles",
+   "golden/inputs/profiles_custom.json",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "stdout": "custom_profile_json/stdout.json"
+ },
+ {
+  "name": "custom_profile_few_samples",
+  "args": [
+   "check",
+   "samples/grip_thin.stl",
+   "--profile",
+   "thin-ok",
+   "--profiles",
+   "golden/inputs/profiles_custom.json",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "stdout": "custom_profile_few_samples/stdout.json"
+ },
+ {
+  "name": "error_pro001",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "--profile",
+   "x",
+   "--profiles",
+   "golden/inputs/profiles_bad_pro001.json"
+  ],
+  "exit": 2,
+  "stderr": "error_pro001/stderr.txt"
+ },
+ {
+  "name": "error_pro002",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "--profile",
+   "x",
+   "--profiles",
+   "golden/inputs/profiles_bad_pro002.json"
+  ],
+  "exit": 2,
+  "stderr": "error_pro002/stderr.txt"
+ },
+ {
+  "name": "error_pro003",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "--profile",
+   "x",
+   "--profiles",
+   "golden/inputs/profiles_bad_pro003.json"
+  ],
+  "exit": 2,
+  "stderr": "error_pro003/stderr.txt"
+ },
+ {
+  "name": "error_pro004",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "--profile",
+   "x",
+   "--profiles",
+   "golden/inputs/profiles_bad_pro004.json"
+  ],
+  "exit": 2,
+  "stderr": "error_pro004/stderr.txt"
+ },
+ {
+  "name": "error_unknown_profile",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "--profile",
+   "no-such"
+  ],
+  "exit": 2,
+  "stderr": "error_unknown_profile/stderr.txt"
+ },
+ {
+  "name": "error_bad_bed",
+  "args": [
+   "check",
+   "samples/grip_ok.stl",
+   "--profile",
+   "general",
+   "--bed",
+   "big"
+  ],
+  "exit": 2,
+  "stderr": "error_bad_bed/stderr.txt"
+ },
+ {
+  "name": "error_missing_file",
+  "args": [
+   "check",
+   "samples/missing.stl",
+   "--profile",
+   "general"
+  ],
+  "exit": 2,
+  "stderr": "error_missing_file/stderr.txt"
+ },
+ {
+  "name": "demo_text",
+  "args": [
+   "demo"
+  ],
+  "exit": 0,
+  "stdout": "demo_text/stdout.txt",
+  "cwd": "temp"
+ }
+]

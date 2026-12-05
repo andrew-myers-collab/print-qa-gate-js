@@ -1,0 +1,31 @@
+golden/inputs/empty.stl: FAIL
+  [MESH001 error] The file cannot be read.
+  What it means: The file is empty, damaged, or not a 3D print file. There is nothing to check.
+  What to do: Download or export the file again. Then run the check again.
+  Data: the file has 0 triangles
+
+golden/inputs/truncated.stl: FAIL
+  [MESH001 error] The file cannot be read.
+  What it means: The file is empty, damaged, or not a 3D print file. There is nothing to check.
+  What to do: Download or export the file again. Then run the check again.
+  Data: the file has 0 triangles
+
+golden/inputs/bad_vertex.stl: FAIL
+  [MESH001 error] The file cannot be read.
+  What it means: The file is empty, damaged, or not a 3D print file. There is nothing to check.
+  What to do: Download or export the file again. Then run the check again.
+  Data: bad vertex line: vertex 1 2
+
+golden/inputs/bad_number.stl: FAIL
+  [MESH001 error] The file cannot be read.
+  What it means: The file is empty, damaged, or not a 3D print file. There is nothing to check.
+  What to do: Download or export the file again. Then run the check again.
+  Data: bad number in vertex line: vertex 1 2 abc
+
+golden/inputs/odd_vertices.stl: FAIL
+  [MESH001 error] The file cannot be read.
+  What it means: The file is empty, damaged, or not a 3D print file. There is nothing to check.
+  What to do: Download or export the file again. Then run the check again.
+  Data: vertex count 4 is not a multiple of 3
+
+5 file(s): 0 PASS, 0 PASS WITH NOTES, 5 FAIL

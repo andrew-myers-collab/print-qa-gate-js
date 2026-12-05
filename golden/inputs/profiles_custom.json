@@ -1,0 +1,40 @@
+{
+ "profiles": [
+  {
+   "name": "cup-handle",
+   "description": "Clip-on handle for a mug",
+   "max_size": [
+    120,
+    60,
+    40
+   ],
+   "min_size": [
+    40,
+    20,
+    10
+   ],
+   "min_wall": 2.5,
+   "warn_wall": 3.0,
+   "max_shells": 1,
+   "wall_samples": 2000
+  },
+  {
+   "name": "thin-ok",
+   "description": "Float sizes and few samples",
+   "max_size": [
+    200.5,
+    100,
+    100
+   ],
+   "min_size": [
+    10,
+    5,
+    1
+   ],
+   "min_wall": 0.5,
+   "warn_wall": 0.75,
+   "max_shells": 2,
+   "wall_samples": 50
+  }
+ ]
+}

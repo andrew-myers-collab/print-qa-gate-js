@@ -1,0 +1,93 @@
+{
+  "files": [
+    {
+      "file": "samples/grip_ok.stl",
+      "result": "PASS",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": 39157.858,
+      "shells": 1,
+      "min_wall_mm": 4.9893,
+      "findings": []
+    },
+    {
+      "file": "samples/grip_thin.stl",
+      "result": "FAIL",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": 7317.822,
+      "shells": 1,
+      "min_wall_mm": 0.7983,
+      "findings": [
+        {
+          "id": "WALL001",
+          "severity": "error",
+          "title": "Walls are too thin.",
+          "meaning": "Some walls are thinner than this device type needs. Thin walls can break or fail to print.",
+          "action": "Ask the designer for thicker walls. Do not print this file as it is.",
+          "data": "min wall 0.80 mm at face 40 (limit 3.00 mm)"
+        }
+      ]
+    },
+    {
+      "file": "samples/grip_notes.stl",
+      "result": "FAIL",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": 19159.157,
+      "shells": 1,
+      "min_wall_mm": 2.1953,
+      "findings": [
+        {
+          "id": "WALL001",
+          "severity": "error",
+          "title": "Walls are too thin.",
+          "meaning": "Some walls are thinner than this device type needs. Thin walls can break or fail to print.",
+          "action": "Ask the designer for thicker walls. Do not print this file as it is.",
+          "data": "min wall 2.20 mm at face 0 (limit 3.00 mm)"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "pass": 1,
+    "notes": 0,
+    "fail": 2
+  }
+}

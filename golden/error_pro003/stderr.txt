@@ -1,0 +1,1 @@
+error: [PRO003] x: min_size 11 > max_size 10 on sorted axis 1

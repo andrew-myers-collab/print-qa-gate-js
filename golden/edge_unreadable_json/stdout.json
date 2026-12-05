@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "file": "golden/inputs/empty.stl",
+      "result": "FAIL",
+      "triangles": 0,
+      "bbox": null,
+      "size": null,
+      "volume_mm3": null,
+      "shells": null,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "MESH001",
+          "severity": "error",
+          "title": "The file cannot be read.",
+          "meaning": "The file is empty, damaged, or not a 3D print file. There is nothing to check.",
+          "action": "Download or export the file again. Then run the check again.",
+          "data": "the file has 0 triangles"
+        }
+      ]
+    },
+    {
+      "file": "golden/inputs/truncated.stl",
+      "result": "FAIL",
+      "triangles": 0,
+      "bbox": null,
+      "size": null,
+      "volume_mm3": null,
+      "shells": null,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "MESH001",
+          "severity": "error",
+          "title": "The file cannot be read.",
+          "meaning": "The file is empty, damaged, or not a 3D print file. There is nothing to check.",
+          "action": "Download or export the file again. Then run the check again.",
+          "data": "the file has 0 triangles"
+        }
+      ]
+    },
+    {
+      "file": "golden/inputs/bad_vertex.stl",
+      "result": "FAIL",
+      "triangles": 0,
+      "bbox": null,
+      "size": null,
+      "volume_mm3": null,
+      "shells": null,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "MESH001",
+          "severity": "error",
+          "title": "The file cannot be read.",
+          "meaning": "The file is empty, damaged, or not a 3D print file. There is nothing to check.",
+          "action": "Download or export the file again. Then run the check again.",
+          "data": "bad vertex line: vertex 1 2"
+        }
+      ]
+    },
+    {
+      "file": "golden/inputs/bad_number.stl",
+      "result": "FAIL",
+      "triangles": 0,
+      "bbox": null,
+      "size": null,
+      "volume_mm3": null,
+      "shells": null,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "MESH001",
+          "severity": "error",
+          "title": "The file cannot be read.",
+          "meaning": "The file is empty, damaged, or not a 3D print file. There is nothing to check.",
+          "action": "Download or export the file again. Then run the check again.",
+          "data": "bad number in vertex line: vertex 1 2 abc"
+        }
+      ]
+    },
+    {
+      "file": "golden/inputs/odd_vertices.stl",
+      "result": "FAIL",
+      "triangles": 0,
+      "bbox": null,
+      "size": null,
+      "volume_mm3": null,
+      "shells": null,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "MESH001",
+          "severity": "error",
+          "title": "The file cannot be read.",
+          "meaning": "The file is empty, damaged, or not a 3D print file. There is nothing to check.",
+          "action": "Download or export the file again. Then run the check again.",
+          "data": "vertex count 4 is not a multiple of 3"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "pass": 0,
+    "notes": 0,
+    "fail": 5
+  }
+}

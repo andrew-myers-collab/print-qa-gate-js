@@ -1,0 +1,1 @@
+[{"name": "x", "description": "d", "max_size": [10, 10, 10], "min_size": [1, 1, 1], "min_wall": 1, "warn_wall": 2, "max_shells": 2.0}]

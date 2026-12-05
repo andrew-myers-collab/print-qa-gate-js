@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "file": "samples/grip_ok.stl",
+      "result": "PASS",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": 39157.858,
+      "shells": 1,
+      "min_wall_mm": null,
+      "findings": []
+    }
+  ],
+  "summary": {
+    "pass": 1,
+    "notes": 0,
+    "fail": 0
+  }
+}

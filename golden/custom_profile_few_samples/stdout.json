@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "file": "samples/grip_thin.stl",
+      "result": "PASS",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": 7317.822,
+      "shells": 1,
+      "min_wall_mm": 0.7983,
+      "findings": []
+    }
+  ],
+  "summary": {
+    "pass": 1,
+    "notes": 0,
+    "fail": 0
+  }
+}

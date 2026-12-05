@@ -1,0 +1,79 @@
+{
+  "files": [
+    {
+      "file": "golden/inputs/degenerate_cube.stl",
+      "result": "PASS WITH NOTES",
+      "triangles": 14,
+      "bbox": [
+        0.0,
+        0.0,
+        0.0,
+        41.0,
+        41.0,
+        41.0
+      ],
+      "size": [
+        41.0,
+        41.0,
+        41.0
+      ],
+      "volume_mm3": 8000.0,
+      "shells": 1,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "MESH005",
+          "severity": "warning",
+          "title": "Some surfaces have no area.",
+          "meaning": "The file has flat pieces with no size. Most printer software ignores them.",
+          "action": "Usually no action is needed. Fix the file if the print shows defects.",
+          "data": "2 face(s) with no area"
+        }
+      ]
+    },
+    {
+      "file": "golden/inputs/collinear_cube.stl",
+      "result": "FAIL",
+      "triangles": 13,
+      "bbox": [
+        0.0,
+        0.0,
+        0.0,
+        42.0,
+        42.0,
+        42.0
+      ],
+      "size": [
+        42.0,
+        42.0,
+        42.0
+      ],
+      "volume_mm3": 8000.0,
+      "shells": 2,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "MESH002",
+          "severity": "error",
+          "title": "The surface has holes.",
+          "meaning": "Some edges of the surface do not join to anything. The printer software may print a broken part.",
+          "action": "Ask the designer for a fixed file. You can also fix it in a free model repair tool.",
+          "data": "3 open edge(s)"
+        },
+        {
+          "id": "MESH005",
+          "severity": "warning",
+          "title": "Some surfaces have no area.",
+          "meaning": "The file has flat pieces with no size. Most printer software ignores them.",
+          "action": "Usually no action is needed. Fix the file if the print shows defects.",
+          "data": "1 face(s) with no area"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "pass": 0,
+    "notes": 1,
+    "fail": 1
+  }
+}

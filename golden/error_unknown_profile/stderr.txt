@@ -1,0 +1,1 @@
+error: unknown profile 'no-such' (known: braille-label, general, key-turner, utensil-grip, wheelchair-clamp)

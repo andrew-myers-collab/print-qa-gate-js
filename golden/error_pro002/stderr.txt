@@ -1,0 +1,1 @@
+error: [PRO002] x: max_shells must be an integer >= 1

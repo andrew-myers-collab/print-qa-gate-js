@@ -1,0 +1,6 @@
+name              max_size       min_size    min_wall  warn_wall  max_shells
+utensil-grip      160, 60, 60    40, 15, 15  2         2.4        1
+key-turner        130, 50, 30    40, 15, 4   2         2.4        1
+braille-label     200, 60, 8     20, 10, 1   0.8       1.2        400
+wheelchair-clamp  120, 80, 80    20, 15, 15  3         4          2
+general           200, 200, 200  5, 5, 0.5   1.2       1.6        50

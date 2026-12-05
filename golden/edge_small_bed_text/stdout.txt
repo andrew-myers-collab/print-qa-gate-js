@@ -1,0 +1,7 @@
+samples/grip_ok.stl: FAIL
+  [SIZE003 error] The part does not fit on the print bed.
+  What it means: The part is larger than the printer in every flat position.
+  What to do: Use a larger printer, or ask the designer for a file split into smaller parts.
+  Data: part 100.00 x 30.00 x 30.00 mm, bed 90.00 x 40.00 x 40.00 mm
+
+1 file(s): 0 PASS, 0 PASS WITH NOTES, 1 FAIL

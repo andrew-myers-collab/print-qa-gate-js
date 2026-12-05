@@ -1,0 +1,13 @@
+samples/grip_notes.stl: PASS WITH NOTES
+  [WALL002 warning] Some walls are close to the lower limit.
+  What it means: The walls pass, but some are only a little thicker than the minimum.
+  What to do: Print with solid walls and full fill. Look for cracks after printing.
+  Data: min wall 2.20 mm at face 0 (note below 2.40 mm)
+
+samples/two_parts.stl: PASS WITH NOTES
+  [SHELL001 warning] The file has more separate pieces than expected.
+  What it means: The file holds pieces that do not touch. This device type should have fewer pieces.
+  What to do: Make sure each piece is meant to be there. Remove extra pieces before printing.
+  Data: 2 separate piece(s), profile allows 1
+
+2 file(s): 0 PASS, 2 PASS WITH NOTES, 0 FAIL

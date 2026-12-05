@@ -1,0 +1,1 @@
+error: --bed must look like 200x200x200 (three positive numbers in mm)

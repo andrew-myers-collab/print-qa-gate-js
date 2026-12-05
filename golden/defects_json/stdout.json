@@ -1,0 +1,350 @@
+{
+  "files": [
+    {
+      "file": "samples/ascii_cube.stl",
+      "result": "FAIL",
+      "triangles": 12,
+      "bbox": [
+        0.0,
+        0.0,
+        0.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "size": [
+        20.0,
+        20.0,
+        20.0
+      ],
+      "volume_mm3": 8000.0,
+      "shells": 1,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "SIZE002",
+          "severity": "error",
+          "title": "The part is too small for this device type.",
+          "meaning": "One side is shorter than the profile allows. The part may be too small or too weak.",
+          "action": "Make sure you picked the right profile and units. Ask the designer for the correct size.",
+          "data": "part 20.00 x 20.00 x 20.00 mm, profile min 40.00 x 15.00 x 15.00 mm"
+        }
+      ]
+    },
+    {
+      "file": "samples/fin.stl",
+      "result": "FAIL",
+      "triangles": 14,
+      "bbox": [
+        0.0,
+        0.0,
+        0.0,
+        20.0,
+        20.0,
+        30.0
+      ],
+      "size": [
+        20.0,
+        20.0,
+        30.0
+      ],
+      "volume_mm3": 8000.0,
+      "shells": 1,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "MESH003",
+          "severity": "error",
+          "title": "Some surfaces meet in a bad way.",
+          "meaning": "Three or more surfaces share one edge. The inside and outside of the part are not clear.",
+          "action": "Ask the designer for a fixed file. You can also fix it in a free model repair tool.",
+          "data": "1 edge(s) shared by 3 or more faces"
+        },
+        {
+          "id": "MESH004",
+          "severity": "error",
+          "title": "Some surfaces face the wrong way.",
+          "meaning": "Some surfaces point in while the surfaces next to them point out. The print can have gaps.",
+          "action": "Fix the file in a model repair tool so that all surfaces face outward.",
+          "data": "1 edge(s) walked the same way by two faces"
+        },
+        {
+          "id": "SIZE002",
+          "severity": "error",
+          "title": "The part is too small for this device type.",
+          "meaning": "One side is shorter than the profile allows. The part may be too small or too weak.",
+          "action": "Make sure you picked the right profile and units. Ask the designer for the correct size.",
+          "data": "part 30.00 x 20.00 x 20.00 mm, profile min 40.00 x 15.00 x 15.00 mm"
+        }
+      ]
+    },
+    {
+      "file": "samples/grip_flipped.stl",
+      "result": "FAIL",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": -39157.858,
+      "shells": 1,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "MESH006",
+          "severity": "error",
+          "title": "The part is inside out.",
+          "meaning": "All surfaces point inward. Some printer software prints nothing or fills the wrong space.",
+          "action": "Flip the surfaces in a model repair tool, or ask the designer for a new export.",
+          "data": "volume -39157.9 mm3 (below zero)"
+        }
+      ]
+    },
+    {
+      "file": "samples/grip_huge.stl",
+      "result": "FAIL",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        400.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        400.0
+      ],
+      "volume_mm3": 156631.433,
+      "shells": 1,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "SIZE001",
+          "severity": "error",
+          "title": "The part is too large for this device type.",
+          "meaning": "One side is longer than the profile allows. The device may be too bulky to use.",
+          "action": "Make sure you picked the right profile. Ask the designer for a smaller version.",
+          "data": "part 400.00 x 30.00 x 30.00 mm, profile max 160.00 x 60.00 x 60.00 mm"
+        },
+        {
+          "id": "SIZE003",
+          "severity": "error",
+          "title": "The part does not fit on the print bed.",
+          "meaning": "The part is larger than the printer in every flat position.",
+          "action": "Use a larger printer, or ask the designer for a file split into smaller parts.",
+          "data": "part 400.00 x 30.00 x 30.00 mm, bed 200.00 x 200.00 x 200.00 mm"
+        }
+      ]
+    },
+    {
+      "file": "samples/grip_inches.stl",
+      "result": "FAIL",
+      "triangles": 384,
+      "bbox": [
+        -0.5906,
+        -0.5906,
+        0.0,
+        0.5906,
+        0.5906,
+        3.937
+      ],
+      "size": [
+        1.1811,
+        1.1811,
+        3.937
+      ],
+      "volume_mm3": 2.39,
+      "shells": 1,
+      "min_wall_mm": 0.1964,
+      "findings": [
+        {
+          "id": "SIZE002",
+          "severity": "error",
+          "title": "The part is too small for this device type.",
+          "meaning": "One side is shorter than the profile allows. The part may be too small or too weak.",
+          "action": "Make sure you picked the right profile and units. Ask the designer for the correct size.",
+          "data": "part 3.94 x 1.18 x 1.18 mm, profile min 40.00 x 15.00 x 15.00 mm"
+        },
+        {
+          "id": "UNIT001",
+          "severity": "warning",
+          "title": "The file may be in inches.",
+          "meaning": "The part is very small, but it fits the profile when each inch becomes 25.4 millimeters.",
+          "action": "Scale the part by 25.4 in the printer software. Then check it again.",
+          "data": "times 25.4 the part is 100.00 x 30.00 x 30.00 mm"
+        },
+        {
+          "id": "WALL001",
+          "severity": "error",
+          "title": "Walls are too thin.",
+          "meaning": "Some walls are thinner than this device type needs. Thin walls can break or fail to print.",
+          "action": "Ask the designer for thicker walls. Do not print this file as it is.",
+          "data": "min wall 0.20 mm at face 17 (limit 2.00 mm)"
+        }
+      ]
+    },
+    {
+      "file": "samples/grip_notes.stl",
+      "result": "PASS WITH NOTES",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": 19159.157,
+      "shells": 1,
+      "min_wall_mm": 2.1953,
+      "findings": [
+        {
+          "id": "WALL002",
+          "severity": "warning",
+          "title": "Some walls are close to the lower limit.",
+          "meaning": "The walls pass, but some are only a little thicker than the minimum.",
+          "action": "Print with solid walls and full fill. Look for cracks after printing.",
+          "data": "min wall 2.20 mm at face 0 (note below 2.40 mm)"
+        }
+      ]
+    },
+    {
+      "file": "samples/grip_ok.stl",
+      "result": "PASS",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": 39157.858,
+      "shells": 1,
+      "min_wall_mm": null,
+      "findings": []
+    },
+    {
+      "file": "samples/grip_open.stl",
+      "result": "FAIL",
+      "triangles": 383,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": 38994.701,
+      "shells": 1,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "MESH002",
+          "severity": "error",
+          "title": "The surface has holes.",
+          "meaning": "Some edges of the surface do not join to anything. The printer software may print a broken part.",
+          "action": "Ask the designer for a fixed file. You can also fix it in a free model repair tool.",
+          "data": "3 open edge(s)"
+        }
+      ]
+    },
+    {
+      "file": "samples/grip_thin.stl",
+      "result": "FAIL",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": 7317.822,
+      "shells": 1,
+      "min_wall_mm": 0.7983,
+      "findings": [
+        {
+          "id": "WALL001",
+          "severity": "error",
+          "title": "Walls are too thin.",
+          "meaning": "Some walls are thinner than this device type needs. Thin walls can break or fail to print.",
+          "action": "Ask the designer for thicker walls. Do not print this file as it is.",
+          "data": "min wall 0.80 mm at face 40 (limit 2.00 mm)"
+        }
+      ]
+    },
+    {
+      "file": "samples/two_parts.stl",
+      "result": "PASS WITH NOTES",
+      "triangles": 24,
+      "bbox": [
+        0.0,
+        0.0,
+        0.0,
+        50.0,
+        20.0,
+        60.0
+      ],
+      "size": [
+        50.0,
+        20.0,
+        60.0
+      ],
+      "volume_mm3": 48000.0,
+      "shells": 2,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "SHELL001",
+          "severity": "warning",
+          "title": "The file has more separate pieces than expected.",
+          "meaning": "The file holds pieces that do not touch. This device type should have fewer pieces.",
+          "action": "Make sure each piece is meant to be there. Remove extra pieces before printing.",
+          "data": "2 separate piece(s), profile allows 1"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "pass": 1,
+    "notes": 2,
+    "fail": 7
+  }
+}

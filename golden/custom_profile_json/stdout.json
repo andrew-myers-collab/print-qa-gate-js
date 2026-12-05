@@ -1,0 +1,62 @@
+{
+  "files": [
+    {
+      "file": "samples/grip_ok.stl",
+      "result": "PASS",
+      "triangles": 384,
+      "bbox": [
+        -15.0,
+        -15.0,
+        0.0,
+        15.0,
+        15.0,
+        100.0
+      ],
+      "size": [
+        30.0,
+        30.0,
+        100.0
+      ],
+      "volume_mm3": 39157.858,
+      "shells": 1,
+      "min_wall_mm": 4.9893,
+      "findings": []
+    },
+    {
+      "file": "samples/ascii_cube.stl",
+      "result": "FAIL",
+      "triangles": 12,
+      "bbox": [
+        0.0,
+        0.0,
+        0.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "size": [
+        20.0,
+        20.0,
+        20.0
+      ],
+      "volume_mm3": 8000.0,
+      "shells": 1,
+      "min_wall_mm": null,
+      "findings": [
+        {
+          "id": "SIZE002",
+          "severity": "error",
+          "title": "The part is too small for this device type.",
+          "meaning": "One side is shorter than the profile allows. The part may be too small or too weak.",
+          "action": "Make sure you picked the right profile and units. Ask the designer for the correct size.",
+          "data": "part 20.00 x 20.00 x 20.00 mm, profile min 40.00 x 20.00 x 10.00 mm"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "pass": 1,
+    "notes": 0,
+    "fail": 1
+  }
+}
